@@ -1,8 +1,13 @@
 
     // CONFIGURATION: replace with your real enquiry address before publishing.
     const BUSINESS_EMAIL = 'hello@example.com';
-    // Photographs are embedded below during packaging; no external dependencies.
-    const PHOTOS = {"office": "assets/images/office.jpg", "meeting": "assets/images/meeting.jpg", "building": "assets/images/building.jpg"};
+    // Resolve local photos from the page so CSS backgrounds and img elements
+    // use the same URLs, including when the site is hosted in a subdirectory.
+    const PHOTOS = Object.fromEntries(Object.entries({
+      office: 'assets/images/office.jpg',
+      meeting: 'assets/images/meeting.jpg',
+      building: 'assets/images/building.jpg'
+    }).map(([name, path]) => [name, new URL(path, document.baseURI).href]));
     const root = document.documentElement;
     root.style.setProperty('--office-image', 'url("' + PHOTOS.office + '")');
     root.style.setProperty('--hero-image', 'url("' + PHOTOS.office + '")');
