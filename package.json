@@ -1,0 +1,10 @@
+{
+  "name": "private-advisor-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static Private Advisor website for GitHub and Hostinger",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "build": "python3 scripts/build.py"
+  }
+}
