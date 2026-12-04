@@ -1,6 +1,6 @@
 
     // CONFIGURATION: replace with your real enquiry address before publishing.
-    const BUSINESS_EMAIL = 'hello@example.com';
+    const BUSINESS_EMAIL = 'hello1@example.com';
     // Resolve local photos from the page so CSS backgrounds and img elements
     // use the same URLs, including when the site is hosted in a subdirectory.
     const PHOTOS = Object.fromEntries(Object.entries({
